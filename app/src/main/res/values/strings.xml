@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">短剧助手</string>
+    <string name="accessibility_service_desc">用于检测短剧页面中的「上滑继续播放剧集」和「本剧已结束」提示，并在随机延迟后自动上滑或点击下一部短剧。所有识别均在本地完成，不联网。</string>
+</resources>

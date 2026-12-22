@@ -1,0 +1,14 @@
+<resources>
+    <color name="bg_screen">#101216</color>
+    <color name="bg_card">#191D24</color>
+    <color name="bg_card_elevated">#222832</color>
+    <color name="stroke_subtle">#2A313D</color>
+    <color name="text_primary">#F2F4F8</color>
+    <color name="text_secondary">#9AA4B2</color>
+    <color name="text_muted">#6B7485</color>
+    <color name="accent_green">#10B981</color>
+    <color name="accent_green_dark">#059669</color>
+    <color name="accent_amber">#F59E0B</color>
+    <color name="accent_red">#EF4444</color>
+    <color name="accent_red_dark">#DC2626</color>
+</resources>
